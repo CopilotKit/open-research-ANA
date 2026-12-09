@@ -25,10 +25,10 @@
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "lucide-react": "^0.454.0",
-    "next": "15.0.2",
+    "next": "15.5.29",
     "openai": "^4.70.2",
-    "react": "19.0.0-rc-02c0e824-20241028",
-    "react-dom": "19.0.0-rc-02c0e824-20241028",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "react-markdown": "^9.0.1",
     "remark-gfm": "^4.0.0",
     "tailwind-merge": "^2.5.4",
@@ -40,7 +40,7 @@
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "eslint": "^8",
-    "eslint-config-next": "15.0.2",
+    "eslint-config-next": "15.5.29",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
     "typescript": "^5"
@@ -48,7 +48,20 @@
   "packageManager": "pnpm@10.2.1",
   "pnpm": {
     "overrides": {
-      "next@>=15.0.0 <15.1.2": ">=15.1.2"
+      "@langchain/community@0": "^0.3.59",
+      "@langchain/core@0": "^0.3.80",
+      "langchain@0": "^0.3.37",
+      "langsmith": "^0.6.0",
+      "axios@1": "^1.21.0",
+      "form-data@4": "^4.0.6",
+      "node-forge@1": "^1.4.3",
+      "@whatwg-node/node-fetch@0.7": "^0.7.18",
+      "graphql-yoga@5": "^5.24.0",
+      "jws@3": "^3.2.3",
+      "jws@4": "^4.0.1",
+      "ws@8": "^8.20.1",
+      "follow-redirects@1": "^1.16.0",
+      "playwright@1": "^1.55.1"
     }
   }
 }
